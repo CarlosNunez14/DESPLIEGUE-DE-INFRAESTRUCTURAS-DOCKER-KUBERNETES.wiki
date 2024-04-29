@@ -1,6 +1,7 @@
 Proyecto fct. Docker y Kubernetes
 1. Introducción.
 
+
 Hemos decidido realizar un proyecto de investigación sobre Docker y Kubernetes.
 La eficiencia y la escalabilidad son elementos cruciales para el éxito de las aplicaciones 
 y servicios en línea. En este contexto, tecnologías como Docker y Kubernetes han 
@@ -20,3 +21,4 @@ El objetivo principal de este proyecto es proporcionar una comprensión profunda
 Docker y Kubernetes, así como ofrecer orientación práctica para su implementación 
 exitosa en proyectos reales. 
 
+``
