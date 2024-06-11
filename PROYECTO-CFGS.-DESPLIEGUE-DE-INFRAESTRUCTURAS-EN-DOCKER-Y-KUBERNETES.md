@@ -1,5 +1,5 @@
 
-                                         Bienvenidos a nuestro proyecto sobre Docker y Kubernetes!
+                                    Bienvenidos a nuestro proyecto sobre Docker y Kubernetes!
 
 
 
